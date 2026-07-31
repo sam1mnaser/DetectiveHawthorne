@@ -1,0 +1,6 @@
+{
+  "name": "Detective Hawthorne",
+  "description": "An AI-powered detective investigation platform where every conversation becomes a confidential case file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
